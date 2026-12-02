@@ -1,0 +1,115 @@
+:root {
+    --text: #222;
+    --muted: #666;
+    --accent: #2b6cb0;
+    --border: #e2e2e2;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background: #fafafa;
+}
+
+.resume {
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 2.5rem;
+    background: #fff;
+    border: 1px solid var(--border);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+.role {
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.contact a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.3rem;
+    margin: 1.8rem 0 0.8rem;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+.job {
+    margin-bottom: 1rem;
+}
+
+.job-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.dates {
+    color: var(--muted);
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.job ul {
+    margin: 0.4rem 0 0 1.2rem;
+}
+
+.skills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skills li {
+    border: 1px solid var(--border);
+    padding: 0.2rem 0.7rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+footer {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    .resume {
+        margin: 0;
+        padding: 1.5rem;
+        border: none;
+    }
+
+    .job-head {
+        flex-direction: column;
+        gap: 0;
+    }
+}
